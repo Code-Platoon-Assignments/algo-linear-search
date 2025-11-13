@@ -26,4 +26,8 @@ describe("tests globalLinearSearch", () => {
   test("globalLinearSearch('n', 'bananas'.split('')) === [2, 4]", () => {
     expect(globalLinearSearch("n", "bananas".split(""))).toEqual([2, 4]);
   });
+
+  test("globalLinearSearch('s', 'mississippi'.split('')) == [2,3,5,6]", () => {
+    expect(globalLinearSearch("s", "mississippi".split(""))).toEqual([2,3,5,6]);
+  })
 });
